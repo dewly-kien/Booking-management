@@ -1,0 +1,52 @@
+[
+  {
+    "id": "bk_1",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "genre": "Programming",
+    "year": 2008,
+    "description": "A handbook of agile software craftsmanship with practical advice on writing readable, maintainable code.",
+    "createdAt": "2026-01-10T08:00:00.000Z",
+    "updatedAt": "2026-01-10T08:00:00.000Z"
+  },
+  {
+    "id": "bk_2",
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt, David Thomas",
+    "genre": "Programming",
+    "year": 1999,
+    "description": "Timeless tips and best practices that help developers become more effective and pragmatic.",
+    "createdAt": "2026-01-11T08:00:00.000Z",
+    "updatedAt": "2026-01-11T08:00:00.000Z"
+  },
+  {
+    "id": "bk_3",
+    "title": "Sapiens: A Brief History of Humankind",
+    "author": "Yuval Noah Harari",
+    "genre": "History",
+    "year": 2011,
+    "description": "An exploration of how Homo sapiens came to dominate the planet through cognitive, agricultural and scientific revolutions.",
+    "createdAt": "2026-01-12T08:00:00.000Z",
+    "updatedAt": "2026-01-12T08:00:00.000Z"
+  },
+  {
+    "id": "bk_4",
+    "title": "Dune",
+    "author": "Tom",
+    "genre": "Science Fiction",
+    "year": 1965,
+    "description": "A sweeping epic of politics, religion and ecology set on the desert planet Arrakis.",
+    "createdAt": "2026-01-13T08:00:00.000Z",
+    "updatedAt": "2026-06-28T09:00:22.388Z"
+  },
+  {
+    "id": "bk_5",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "genre": "Self-Help",
+    "year": 2018,
+    "description": "A proven framework for building good habits and breaking bad ones through tiny, incremental changes.",
+    "createdAt": "2026-01-14T08:00:00.000Z",
+    "updatedAt": "2026-01-14T08:00:00.000Z"
+  }
+]
